@@ -20,12 +20,18 @@ Deve ser enviado no corpo da requisição POST os dados do novo funcionario:
 *	password : Senha do usuario usado na aplicação mobile.
 ⦁	level : Permissão do usuario do sistema (1: Admin, 2:Funcionario).
 **RES:**
-Error: 
-	Status: 400
-	 JSON: {msg: "Funcionário já cadastrado no sistema"})
-Sucess: 
-	Status: 200
- JSON: {msg: "Funcionário cadastrado no sistema.", data: <dados do funcionario>}
+
+**Error:**
+
+Status: 400
+
+JSON: {msg: "Funcionário já cadastrado no sistema"})
+
+**Sucess:**
+
+Status: 200
+
+JSON: {msg: "Funcionário cadastrado no sistema.", data: <dados do funcionario>}
 
 
 * ## **FuncionarioController.update(req, res)**
@@ -47,13 +53,20 @@ Deve ser enviado no corpo da requisição POST os novos dados do funcionario:
 *	user_name : Nome de usuario do funcionario usado na aplicação mobile.
 *	password : Senha do usuario usado na aplicação mobile.
 *	level : Permissão do usuario do sistema (1: Admin, 2:Funcionario).
+
 **RES:**
-Error: 
-	Status: 400
-	 JSON: {msg: "Não foi possível realizar a alteração!"})
-Sucess: 
-	Status: 200
- JSON: {msg: "Funcionário atualizado com sucessoQ", data: <dados do funcionario atualizados>}
+
+**Error:** 
+
+Status: 400
+
+JSON: {msg: "Não foi possível realizar a alteração!"})
+
+**Sucess:**
+
+Status: 200
+
+JSON: {msg: "Funcionário atualizado com sucessoQ", data: <dados do funcionario atualizados>}
 
 
 
@@ -67,16 +80,23 @@ Sucess:
 
 
 **REQ:**
+
 Deve ser enviado no corpo da requisição GET o CPF do funcionário a ser buscado:
 *	cpf : CPF do funcionário.
 
 **RES:**
-Error: 
-	Status: 400
-	 JSON: {msg: "Funcionário não encontrado!"})
-Sucess: 
-	Status: 200
- JSON: {data: <dados do funcionario>}
+
+**Error:**
+
+Status: 400
+
+JSON: {msg: "Funcionário não encontrado!"})
+
+**Sucess:**
+
+Status: 200
+
+JSON: {data: <dados do funcionario>}
 
 
 
@@ -90,13 +110,20 @@ Sucess:
 
 
 **REQ:**
+
 Deve ser enviado no corpo da requisição DELETE o CPF do funcionário a ser buscado:
 *	cpf : CPF do funcionário.
 
 **RES:**
-Error: 
-	Status: 400
-	 JSON: {msg: "Funcionário não encontrado!"})
-Sucess: 
-	Status: 200
- JSON: {msg:"Funcionário removido!", data: <dados do funcionario>}
+
+**Error:**
+
+Status: 400
+
+JSON: {msg: "Funcionário não encontrado!"})
+
+**Sucess:** 
+
+Status: 200
+
+JSON: {msg:"Funcionário removido!", data: <dados do funcionario>}
