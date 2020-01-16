@@ -19,6 +19,7 @@ Deve ser enviado no corpo da requisição POST os dados do novo funcionario:
 *	user_name : Nome de usuario do funcionario usado na aplicação mobile.
 *	password : Senha do usuario usado na aplicação mobile.
 ⦁	level : Permissão do usuario do sistema (1: Admin, 2:Funcionario).
+
 **RES:**
 
 **Error:**
