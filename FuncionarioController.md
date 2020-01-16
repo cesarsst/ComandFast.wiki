@@ -7,18 +7,18 @@
 
 **Metodo:** POST
 
-**Describe:** Recebe uma requisição do metodo POST com os dados referente a criação de um novo funcionario no sistema.
+**Describe:** Recebe uma requisição do método POST com os dados referente a criação de um novo funcionário no sistema.
  
 
 **REQ:**
-Deve ser enviado no corpo da requisição POST os dados do novo funcionario:
+Deve ser enviado no corpo da requisição POST os dados do novo funcionário:
 *	cpf : CPF do funcionário.
 *	name : Nome completo do funcionário. 
 *	tel : Telefone completo (com DDD), somente números.
-*	ano_nasc : Ano de nascimento no padrao ano-mes-dia (Ex: 1999-01-09).
-*	user_name : Nome de usuario do funcionario usado na aplicação mobile.
-*	password : Senha do usuario usado na aplicação mobile.
-⦁	level : Permissão do usuario do sistema (1: Admin, 2:Funcionario).
+*	ano_nasc : Ano de nascimento no padrão ano-mes-dia (Ex: 1999-01-09).
+*	user_name : Nome de usuário do funcionário usado na aplicação mobile.
+*	password : Senha do usuário usado na aplicação mobile.
+⦁	level : Permissão do usuário do sistema (1: Admin, funcionário).
 
 **RES:**
 
@@ -32,7 +32,7 @@ JSON: {msg: "Funcionário já cadastrado no sistema"})
 
 Status: 200
 
-JSON: {msg: "Funcionário cadastrado no sistema.", data: <dados do funcionario>}
+JSON: {msg: "Funcionário cadastrado no sistema.", data: <dados do funcionário>}
 
 
 * ## **FuncionarioController.update(req, res)**
@@ -41,19 +41,19 @@ JSON: {msg: "Funcionário cadastrado no sistema.", data: <dados do funcionario>}
 
 **Metodo:** PUT
 
-**Describe:** Recebe uma requisição do metodo PUT com os dados referente a alteração de um funcionário no sistema. 
+**Describe:** Recebe uma requisição do método PUT com os dados referente a alteração de um funcionário no sistema. 
 
 
 **REQ:**
-Deve ser enviado no corpo da requisição POST os novos dados do funcionario:
+Deve ser enviado no corpo da requisição POST os novos dados do funcionário:
 *	cpfSearch: CPF do funcionário a ter os dados alterados 
 *	cpf : CPF do funcionário.
 *	name : Nome completo do funcionário. 
 *	tel : Telefone completo (com DDD), somente números.
-*	ano_nasc : Ano de nascimento no padrao ano-mes-dia (Ex: 1999-01-09).
-*	user_name : Nome de usuario do funcionario usado na aplicação mobile.
-*	password : Senha do usuario usado na aplicação mobile.
-*	level : Permissão do usuario do sistema (1: Admin, 2:Funcionario).
+*	ano_nasc : Ano de nascimento no padrão ano-mes-dia (Ex: 1999-01-09).
+*	user_name : Nome de usuário do funcionário usado na aplicação mobile.
+*	password : Senha do usuário usado na aplicação mobile.
+*	level : Permissão do usuário do sistema (1: Admin, funcionário).
 
 **RES:**
 
@@ -67,7 +67,7 @@ JSON: {msg: "Não foi possível realizar a alteração!"})
 
 Status: 200
 
-JSON: {msg: "Funcionário atualizado com sucessoQ", data: <dados do funcionario atualizados>}
+JSON: {msg: "Funcionário atualizado com sucesso", data: <dados do funcionário atualizados>}
 
 
 
@@ -77,7 +77,7 @@ JSON: {msg: "Funcionário atualizado com sucessoQ", data: <dados do funcionario 
 
 **Metodo**: GET
 
-**Describe:** Recebe uma requisição do metodo GET com um número de CPF e retorna os dados do funcionário, se existente no banco de dados. 
+**Describe:** Recebe uma requisição do método GET com um número de CPF e retorna os dados do funcionário, se existente no banco de dados. 
 
 
 **REQ:**
@@ -97,7 +97,7 @@ JSON: {msg: "Funcionário não encontrado!"})
 
 Status: 200
 
-JSON: {data: <dados do funcionario>}
+JSON: {data: <dados do funcionário>}
 
 
 
@@ -107,7 +107,7 @@ JSON: {data: <dados do funcionario>}
 
 **Metodo:** DELETE
 
-**Describe:** Recebe uma requisição do metodo DELETE com o CPF do funcionário a ser deletado do sistema.
+**Describe:** Recebe uma requisição do método DELETE com o CPF do funcionário a ser deletado do sistema.
 
 
 **REQ:**
@@ -127,4 +127,4 @@ JSON: {msg: "Funcionário não encontrado!"})
 
 Status: 200
 
-JSON: {msg:"Funcionário removido!", data: <dados do funcionario>}
+JSON: {msg:"Funcionário removido!", data: <dados do funcionário>}
