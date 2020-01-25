@@ -107,7 +107,7 @@ JSON: {data: <dados do funcionário>}
 
 **Metodo:** DELETE
 
-**Describe:** Recebe uma requisição do método DELETE com o CPF do funcionário a ser deletado do sistema.
+**Describe:** Recebe uma requisição do método DELETE com o CPF do funcionário a ser deletado do sistema, o endereço é removido juntamente com o funcionário.
 
 
 **REQ:**
@@ -122,6 +122,12 @@ Deve ser enviado no corpo da requisição DELETE o CPF do funcionário a ser bus
 Status: 400
 
 JSON: {msg: "Funcionário não encontrado!"})
+
+**Error 02:**
+
+Status: 400
+
+JSON: {msg: "Não foi possível realizar a operação!"})
 
 **Sucess:** 
 
